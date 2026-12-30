@@ -1,0 +1,519 @@
+{
+  "amplifiers": [
+    {
+      "name": "Marshall JCM800 2203",
+      "powerWatts": 100,
+      "priceUsd": 2499.99
+    },
+    {
+      "name": "Fender Twin Reverb '65 Reissue",
+      "powerWatts": 85,
+      "priceUsd": 1649.00
+    },
+    {
+      "name": "Mesa/Boogie Dual Rectifier",
+      "powerWatts": 150,
+      "priceUsd": 2899.50
+    },
+    {
+      "name": "Vox AC30 Custom",
+      "powerWatts": 30,
+      "priceUsd": 1299.99
+    },
+    {
+      "name": "Orange Rockerverb 50 MKIII",
+      "powerWatts": 50,
+      "priceUsd": 2199.00
+    },
+    {
+      "name": "Peavey 6505 112 Combo",
+      "powerWatts": 60,
+      "priceUsd": 1199.95
+    },
+    {
+      "name": "Boss Katana-100 MkII",
+      "powerWatts": 100,
+      "priceUsd": 349.99
+    },
+    {
+      "name": "Randall Century 200",
+      "powerWatts": 200,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Krank Revolution",
+      "powerWatts": 100,
+      "priceUsd": 2099.00
+    },
+    {
+      "name": "EVH 5150 III 50W",
+      "powerWatts": 50,
+      "priceUsd": 1599.99
+    },
+    {
+      "name": "Soldano SLO-100",
+      "powerWatts": 100,
+      "priceUsd": 3999.00
+    },
+    {
+      "name": "Diezel VH4",
+      "powerWatts": 100,
+      "priceUsd": 4499.00
+    },
+    {
+      "name": "Engl Powerball II",
+      "powerWatts": 100,
+      "priceUsd": 2799.00
+    },
+    {
+      "name": "Hughes & Kettner TriAmp MK3",
+      "powerWatts": 150,
+      "priceUsd": 3299.00
+    },
+    {
+      "name": "Blackstar HT Stage 100",
+      "powerWatts": 100,
+      "priceUsd": 1099.99
+    },
+    {
+      "name": "PRS Archon 50",
+      "powerWatts": 50,
+      "priceUsd": 1749.00
+    },
+    {
+      "name": "Friedman BE-100 Deluxe",
+      "powerWatts": 100,
+      "priceUsd": 3799.00
+    },
+    {
+      "name": "Bogner Ecstasy 101B",
+      "powerWatts": 100,
+      "priceUsd": 4199.00
+    },
+    {
+      "name": "Revv Generator 120 MK3",
+      "powerWatts": 120,
+      "priceUsd": 3899.00
+    },
+    {
+      "name": "Victory Kraken",
+      "powerWatts": 50,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Marshall JCM800 2203",
+      "powerWatts": 100,
+      "priceUsd": 2499.99
+    },
+    {
+      "name": "Fender Twin Reverb '65 Reissue",
+      "powerWatts": 85,
+      "priceUsd": 1649.00
+    },
+    {
+      "name": "Mesa/Boogie Dual Rectifier",
+      "powerWatts": 150,
+      "priceUsd": 2899.50
+    },
+    {
+      "name": "Vox AC30 Custom",
+      "powerWatts": 30,
+      "priceUsd": 1299.99
+    },
+    {
+      "name": "Orange Rockerverb 50 MKIII",
+      "powerWatts": 50,
+      "priceUsd": 2199.00
+    },
+    {
+      "name": "Randall Century 200",
+      "powerWatts": 200,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Krank Revolution",
+      "powerWatts": 100,
+      "priceUsd": 2099.00
+    },
+    {
+      "name": "Peavey 6505 112 Combo",
+      "powerWatts": 60,
+      "priceUsd": 1199.95
+    },
+    {
+      "name": "Boss Katana-100 MkII",
+      "powerWatts": 100,
+      "priceUsd": 349.99
+    },
+    {
+      "name": "EVH 5150 III 50W",
+      "powerWatts": 50,
+      "priceUsd": 1599.99
+    },
+    {
+      "name": "Soldano SLO-100",
+      "powerWatts": 100,
+      "priceUsd": 3999.00
+    },
+    {
+      "name": "Diezel VH4",
+      "powerWatts": 100,
+      "priceUsd": 4499.00
+    },
+    {
+      "name": "Marshall JCM800 2203",
+      "powerWatts": 100,
+      "priceUsd": 2499.99
+    },
+    {
+      "name": "Engl Powerball II",
+      "powerWatts": 100,
+      "priceUsd": 2799.00
+    },
+    {
+      "name": "Hughes & Kettner TriAmp MK3",
+      "powerWatts": 150,
+      "priceUsd": 3299.00
+    },
+    {
+      "name": "Fender Twin Reverb '65 Reissue",
+      "powerWatts": 85,
+      "priceUsd": 1649.00
+    },
+    {
+      "name": "Blackstar HT Stage 100",
+      "powerWatts": 100,
+      "priceUsd": 1099.99
+    },
+    {
+      "name": "PRS Archon 50",
+      "powerWatts": 50,
+      "priceUsd": 1749.00
+    },
+    {
+      "name": "Friedman BE-100 Deluxe",
+      "powerWatts": 100,
+      "priceUsd": 3799.00
+    },
+    {
+      "name": "Randall Century 200",
+      "powerWatts": 200,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Bogner Ecstasy 101B",
+      "powerWatts": 100,
+      "priceUsd": 4199.00
+    },
+    {
+      "name": "Revv Generator 120 MK3",
+      "powerWatts": 120,
+      "priceUsd": 3899.00
+    },
+    {
+      "name": "Victory Kraken",
+      "powerWatts": 50,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Mesa/Boogie Dual Rectifier",
+      "powerWatts": 150,
+      "priceUsd": 2899.50
+    },
+    {
+      "name": "Krank Revolution",
+      "powerWatts": 100,
+      "priceUsd": 2099.00
+    },
+    {
+      "name": "Vox AC30 Custom",
+      "powerWatts": 30,
+      "priceUsd": 1299.99
+    },
+    {
+      "name": "Marshall JCM800 2203",
+      "powerWatts": 100,
+      "priceUsd": 2499.99
+    },
+    {
+      "name": "Orange Rockerverb 50 MKIII",
+      "powerWatts": 50,
+      "priceUsd": 2199.00
+    },
+    {
+      "name": "Peavey 6505 112 Combo",
+      "powerWatts": 60,
+      "priceUsd": 1199.95
+    },
+    {
+      "name": "Soldano SLO-100",
+      "powerWatts": 100,
+      "priceUsd": 3999.00
+    },
+    {
+      "name": "Boss Katana-100 MkII",
+      "powerWatts": 100,
+      "priceUsd": 349.99
+    },
+    {
+      "name": "Diezel VH4",
+      "powerWatts": 100,
+      "priceUsd": 4499.00
+    },
+    {
+      "name": "EVH 5150 III 50W",
+      "powerWatts": 50,
+      "priceUsd": 1599.99
+    },
+    {
+      "name": "Randall Century 200",
+      "powerWatts": 200,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Fender Twin Reverb '65 Reissue",
+      "powerWatts": 85,
+      "priceUsd": 1649.00
+    },
+    {
+      "name": "Engl Powerball II",
+      "powerWatts": 100,
+      "priceUsd": 2799.00
+    },
+    {
+      "name": "Friedman BE-100 Deluxe",
+      "powerWatts": 100,
+      "priceUsd": 3799.00
+    },
+    {
+      "name": "Krank Revolution",
+      "powerWatts": 100,
+      "priceUsd": 2099.00
+    },
+    {
+      "name": "Hughes & Kettner TriAmp MK3",
+      "powerWatts": 150,
+      "priceUsd": 3299.00
+    },
+    {
+      "name": "Mesa/Boogie Dual Rectifier",
+      "powerWatts": 150,
+      "priceUsd": 2899.50
+    },
+    {
+      "name": "Blackstar HT Stage 100",
+      "powerWatts": 100,
+      "priceUsd": 1099.99
+    },
+    {
+      "name": "PRS Archon 50",
+      "powerWatts": 50,
+      "priceUsd": 1749.00
+    },
+    {
+      "name": "Marshall JCM800 2203",
+      "powerWatts": 100,
+      "priceUsd": 2499.99
+    },
+    {
+      "name": "Bogner Ecstasy 101B",
+      "powerWatts": 100,
+      "priceUsd": 4199.00
+    },
+    {
+      "name": "Revv Generator 120 MK3",
+      "powerWatts": 120,
+      "priceUsd": 3899.00
+    },
+    {
+      "name": "Vox AC30 Custom",
+      "powerWatts": 30,
+      "priceUsd": 1299.99
+    },
+    {
+      "name": "Victory Kraken",
+      "powerWatts": 50,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Randall Century 200",
+      "powerWatts": 200,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Orange Rockerverb 50 MKIII",
+      "powerWatts": 50,
+      "priceUsd": 2199.00
+    },
+    {
+      "name": "Peavey 6505 112 Combo",
+      "powerWatts": 60,
+      "priceUsd": 1199.95
+    },
+    {
+      "name": "Fender Twin Reverb '65 Reissue",
+      "powerWatts": 85,
+      "priceUsd": 1649.00
+    },
+    {
+      "name": "Soldano SLO-100",
+      "powerWatts": 100,
+      "priceUsd": 3999.00
+    },
+    {
+      "name": "Boss Katana-100 MkII",
+      "powerWatts": 100,
+      "priceUsd": 349.99
+    },
+    {
+      "name": "Krank Revolution",
+      "powerWatts": 100,
+      "priceUsd": 2099.00
+    },
+    {
+      "name": "Diezel VH4",
+      "powerWatts": 100,
+      "priceUsd": 4499.00
+    },
+    {
+      "name": "EVH 5150 III 50W",
+      "powerWatts": 50,
+      "priceUsd": 1599.99
+    },
+    {
+      "name": "Mesa/Boogie Dual Rectifier",
+      "powerWatts": 150,
+      "priceUsd": 2899.50
+    },
+    {
+      "name": "Marshall JCM800 2203",
+      "powerWatts": 100,
+      "priceUsd": 2499.99
+    },
+    {
+      "name": "Engl Powerball II",
+      "powerWatts": 100,
+      "priceUsd": 2799.00
+    },
+    {
+      "name": "Friedman BE-100 Deluxe",
+      "powerWatts": 100,
+      "priceUsd": 3799.00
+    },
+    {
+      "name": "Randall Century 200",
+      "powerWatts": 200,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Hughes & Kettner TriAmp MK3",
+      "powerWatts": 150,
+      "priceUsd": 3299.00
+    },
+    {
+      "name": "Vox AC30 Custom",
+      "powerWatts": 30,
+      "priceUsd": 1299.99
+    },
+    {
+      "name": "Blackstar HT Stage 100",
+      "powerWatts": 100,
+      "priceUsd": 1099.99
+    },
+    {
+      "name": "PRS Archon 50",
+      "powerWatts": 50,
+      "priceUsd": 1749.00
+    },
+    {
+      "name": "Krank Revolution",
+      "powerWatts": 100,
+      "priceUsd": 2099.00
+    },
+    {
+      "name": "Fender Twin Reverb '65 Reissue",
+      "powerWatts": 85,
+      "priceUsd": 1649.00
+    },
+    {
+      "name": "Bogner Ecstasy 101B",
+      "powerWatts": 100,
+      "priceUsd": 4199.00
+    },
+    {
+      "name": "Orange Rockerverb 50 MKIII",
+      "powerWatts": 50,
+      "priceUsd": 2199.00
+    },
+    {
+      "name": "Revv Generator 120 MK3",
+      "powerWatts": 120,
+      "priceUsd": 3899.00
+    },
+    {
+      "name": "Peavey 6505 112 Combo",
+      "powerWatts": 60,
+      "priceUsd": 1199.95
+    },
+    {
+      "name": "Victory Kraken",
+      "powerWatts": 50,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Randall Century 200",
+      "powerWatts": 200,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Mesa/Boogie Dual Rectifier",
+      "powerWatts": 150,
+      "priceUsd": 2899.50
+    },
+    {
+      "name": "Soldano SLO-100",
+      "powerWatts": 100,
+      "priceUsd": 3999.00
+    },
+    {
+      "name": "Marshall JCM800 2203",
+      "powerWatts": 100,
+      "priceUsd": 2499.99
+    },
+    {
+      "name": "Krank Revolution",
+      "powerWatts": 100,
+      "priceUsd": 2099.00
+    },
+    {
+      "name": "Boss Katana-100 MkII",
+      "powerWatts": 100,
+      "priceUsd": 349.99
+    },
+    {
+      "name": "Diezel VH4",
+      "powerWatts": 100,
+      "priceUsd": 4499.00
+    },
+    {
+      "name": "EVH 5150 III 50W",
+      "powerWatts": 50,
+      "priceUsd": 1599.99
+    },
+    {
+      "name": "Fender Twin Reverb '65 Reissue",
+      "powerWatts": 85,
+      "priceUsd": 1649.00
+    },
+    {
+      "name": "Randall Century 200",
+      "powerWatts": 200,
+      "priceUsd": 1899.00
+    },
+    {
+      "name": "Krank Revolution",
+      "powerWatts": 100,
+      "priceUsd": 2099.00
+    }
+  ]
+}
