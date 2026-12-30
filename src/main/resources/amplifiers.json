@@ -514,6 +514,11 @@
       "name": "Krank Revolution",
       "powerWatts": 100,
       "priceUsd": 2099.00
+    },
+    {
+      "name": "Test",
+      "powerWatts" : -1,
+      "priceUsd": -1
     }
   ]
 }
